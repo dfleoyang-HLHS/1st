@@ -185,7 +185,19 @@
       "title": "雲林區免試入學",
       "url": "https://sites.google.com/hlhs.hlc.edu.tw/yulin2027/full-page-embed",
       "category": "行政"
+    },
+    {
+      "id": 40,
+      "title": "氧化還原1",
+      "url": "https://dfleoyang-hlhs.github.io/redox/",
+      "category": "教學"
+    },
+    {
+      "id": 41,
+      "title": "氧化還原2",
+      "url": "https://dfleoyang-hlhs.github.io/redox/udl-redox/",
+      "category": "教學"
     }
   ],
-  "nextId": 40
+  "nextId": 42
 }
