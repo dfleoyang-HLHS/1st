@@ -49,6 +49,18 @@
       "category": "行政"
     },
     {
+      "id": 39,
+      "title": "教學網站指令生成器",
+      "url": "https://dfleoyang-hlhs.github.io/webborn/",
+      "category": "教學"
+    },
+    {
+      "id": 31,
+      "title": "MBTI",
+      "url": "https://dfleoyang-hlhs.github.io/mbti/",
+      "category": "教學"
+    },
+    {
       "id": 29,
       "title": "CHEM2026",
       "url": "https://dfleoyang-hlhs.github.io/CHEM2026/",
@@ -139,12 +151,6 @@
       "category": "行政"
     },
     {
-      "id": 31,
-      "title": "MBTI",
-      "url": "https://dfleoyang-hlhs.github.io/mbti/",
-      "category": "教學"
-    },
-    {
       "id": 32,
       "title": "NPDL2026",
       "url": "https://dfleoyang-hlhs.github.io/1027test/",
@@ -181,5 +187,5 @@
       "category": "行政"
     }
   ],
-  "nextId": 39
+  "nextId": 40
 }
