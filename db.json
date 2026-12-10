@@ -55,6 +55,18 @@
       "category": "教學"
     },
     {
+      "id": 42,
+      "title": "遊戲網站指令生成器",
+      "url": "https://dfleoyang-hlhs.github.io/gameweb_generate/",
+      "category": "教學"
+    },
+    {
+      "id": 43,
+      "title": "組織圖指令生成器",
+      "url": "https://dfleoyang-hlhs.github.io/floworgan/",
+      "category": "教學"
+    },
+    {
       "id": 31,
       "title": "MBTI",
       "url": "https://dfleoyang-hlhs.github.io/mbti/",
@@ -199,5 +211,5 @@
       "category": "教學"
     }
   ],
-  "nextId": 42
+  "nextId": 44
 }
