@@ -209,7 +209,13 @@
       "title": "氧化還原2",
       "url": "https://dfleoyang-hlhs.github.io/redox/udl-redox/",
       "category": "教學"
+    },
+    {
+      "id": 44,
+      "title": "影片生成prompting",
+      "url": "https://dfleoyang-hlhs.github.io/mootcourt/",
+      "category": "教學"
     }
   ],
-  "nextId": 44
+  "nextId": 45
 }
