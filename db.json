@@ -67,6 +67,12 @@
       "category": "教學"
     },
     {
+      "id": 45,
+      "title": "NOPQ生成及自動批注",
+      "url": "https://script.google.com/a/macros/hlhs.hlc.edu.tw/s/AKfycbxrCox4Q_J17Wy6RXF9vmdiGGPUuejSJnzazC9d0T-aHTlfDfTgirijRzcVGh_pQu-M/exec",
+      "category": "教學"
+    },
+    {
       "id": 31,
       "title": "MBTI",
       "url": "https://dfleoyang-hlhs.github.io/mbti/",
@@ -217,5 +223,5 @@
       "category": "教學"
     }
   ],
-  "nextId": 45
+  "nextId": 46
 }
